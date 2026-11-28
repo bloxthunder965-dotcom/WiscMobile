@@ -61,9 +61,9 @@ android {
         release {
             if (hasWiscKeystore) {
                 storeFile wiscKeystoreFile
-                storePassword System.getenv("WISC_KEYSTORE_PASSWORD") ?: "wiscbuild2026"
+                storePassword System.getenv("WISC_KEYSTORE_PASSWORD")
                 keyAlias System.getenv("WISC_KEY_ALIAS") ?: "wisc"
-                keyPassword System.getenv("WISC_KEY_PASSWORD") ?: "wiscbuild2026"
+                keyPassword System.getenv("WISC_KEY_PASSWORD")
             }
         }
     }
