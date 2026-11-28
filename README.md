@@ -1,6 +1,6 @@
-# Wisc
+# WiscMobile
 
-**Wisc** is a custom Android launcher for **Minecraft: Java Edition**, built on the
+**WiscMobile** is an **Android** launcher of **WiscLauncher** on pc for **Minecraft: Java Edition**, built on the
 now-archived **HyperLauncher** engine.
 
 It runs the real desktop Java Edition of Minecraft on Android (arm64 / arm32 / x86 /
