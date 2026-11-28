@@ -1,4 +1,12 @@
-# WiscMobile
+<p align="center">
+  <img src="docs/logo.png" width="140" height="140" alt="WiscMobile logo">
+</p>
+
+<h1 align="center">WiscMobile</h1>
+
+<p align="center">
+  <b>An Android launcher of WiscLauncher on PC for Minecraft: Java Edition</b>
+</p>
 
 **WiscMobile** is an **Android** launcher of **WiscLauncher** on pc for **Minecraft: Java Edition**, built on the
 now-archived **HyperLauncher** engine.
@@ -9,6 +17,19 @@ OpenGL translation.
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/home.png" width="49%" alt="WiscMobile home screen">
+  <img src="docs/screenshots/edit-instance.png" width="49%" alt="WiscMobile edit instance screen">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/settings.png" width="49%" alt="WiscMobile settings screen">
+</p>
+
+---
+
 ## Built on HyperLauncher
 
 This project is a modified copy of [HyperLauncher](https://github.com/ashmeet-op/HyperLauncher)
@@ -16,11 +37,11 @@ This project is a modified copy of [HyperLauncher](https://github.com/ashmeet-op
 which is based on [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher).
 
 All credit for the launcher engine goes to those projects and their contributors.
-Wisc is the UI/branding layer plus a small set of fixes on top of that engine.
+WiscMobile is the UI/branding layer plus a small set of fixes on top of that engine.
 
 ### HyperLauncher files used
 
-The Wisc app is a direct derivative of the HyperLauncher Android client. The following
+The WiscMobile app is a direct derivative of the HyperLauncher Android client. The following
 HyperLauncher parts are used verbatim or with modifications:
 
 | Path | Origin / purpose |
@@ -36,20 +57,20 @@ HyperLauncher parts are used verbatim or with modifications:
 
 Original copyright headers are kept in the source files. See [`LICENSE`](LICENSE).
 
-### What Wisc changes
+### What WiscMobile changes
 
-- Wisc branding: name, theme, colours, logo and adaptive icon.
+- WiscMobile branding: name, theme, colours, logo and adaptive icon.
 - Removed the Discord tile and Discord button from the launcher UI.
 - Fixed a crash (`NullPointerException` in `dispatchDetachedFromWindow`) when the game
   surface is detached; the surface is now released safely.
 - Disabled the upstream update checker and removed the "Launcher Updates" settings group.
-- General UI cleanup carried over from the Wisc shell work.
+- General UI cleanup carried over from the WiscMobile shell work.
 
 ---
 
 ## Supported Minecraft versions
 
-Wisc ships the **GLFW + LWJGL 3.4.1** engine path, so it supports:
+WiscMobile ships the **GLFW + LWJGL 3.4.1** engine path, so it supports:
 
 - Minecraft **26.2** and **26.1.x** (Java 25)
 - Minecraft **1.21.x** and older (Java 21 / 17 / 8 depending on the version)
@@ -95,7 +116,7 @@ distribution, change `applicationId` in `app_pojavlauncher/build.gradle` and reb
 
 ## License
 
-Wisc is distributed under the **GNU Lesser General Public License v3.0** — see
+WiscMobile is distributed under the **GNU Lesser General Public License v3.0** — see
 [`LICENSE`](LICENSE). This is the same license as the upstream projects. If you
 redistribute a modified version, keep the license and the original copyright notices.
 
