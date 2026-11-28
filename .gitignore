@@ -1,0 +1,30 @@
+# Gradle / Kotlin / IDE
+/.gradle/
+/.kotlin/
+/build/
+**/build/
+**/.cxx/
+.idea/
+.vs/
+*.iml
+
+# Local machine configuration
+local.properties
+
+# Signing material — never commit keystores
+*.jks
+*.keystore
+
+# Build outputs
+*.apk
+*.aab
+app_pojavlauncher/full/
+
+# Downloaded runtimes (fetched at build time)
+app_pojavlauncher/src/main/assets/components/jre
+app_pojavlauncher/src/main/assets/components/jre-new/
+app_pojavlauncher/src/main/assets/components/jre-21/
+/app_pojavlauncher/libs/ltw-release.aar
+
+# Secrets
+/curseforge_key.txt
